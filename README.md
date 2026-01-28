@@ -14,7 +14,7 @@ I enjoy working across the stack, optimizing systems, and writing clean, maintai
 
 💡 Always curious. Always improving.
 
-🌐 **To get to know more about me, visit my portfolio:**  
+🌐 **To get to know more about me, visit my portfolio**  
 
 
 ---
